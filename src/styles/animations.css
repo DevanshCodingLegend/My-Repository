@@ -1,0 +1,24 @@
+@keyframes navFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% { opacity: 0.8; }
+  50% { opacity: 1; text-shadow: 0 0 12px rgba(201, 168, 76, 0.4); }
+  100% { opacity: 0.8; }
+}
+
+.animate-nav-fade-in {
+  animation: navFadeIn 0.8s ease-out 1.5s forwards;
+}
+
+.animate-shimmer {
+  animation: shimmer 4s ease-in-out infinite;
+}

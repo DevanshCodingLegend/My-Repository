@@ -1,0 +1,48 @@
+.storybook-texture {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.15;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+.particle {
+  position: absolute;
+  top: -10%;
+  pointer-events: none;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { transform: translateY(120vh) rotate(360deg) translateX(50px); opacity: 0; }
+}
+
+.leaf {
+  width: 12px;
+  height: 12px;
+  background-color: #d96c4a;
+  border-radius: 0 10px 0 10px;
+  opacity: 0.8;
+}
+
+.snow {
+  width: 6px;
+  height: 6px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ffffff;
+  opacity: 0.9;
+}
+
+.petal {
+  width: 14px;
+  height: 10px;
+  background-color: #ffb7c5;
+  border-radius: 10px 0 10px 0;
+  opacity: 0.7;
+}
